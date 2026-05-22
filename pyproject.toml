@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geochem-agent"
+version = "0.1.0"
+description = "Agentic geochemical characterization + ML-surrogate reactive transport on Dutch BRO open data"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kiarash Mansourpour", email = "kiarash.mansourpour@gmail.com" }]
+license = { text = "MIT" }
+keywords = ["geochemistry", "PHREEQC", "reactive transport", "surrogate model", "LLM agent", "BRO", "subsurface"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+    "scikit-learn>=1.4",
+    "umap-learn>=0.5.5",
+    "joblib>=1.3",
+    "requests>=2.31",
+    "phreeqpython>=1.5.2",
+    "torch>=2.2",
+    "anthropic>=0.40",
+    "streamlit>=1.32",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+    "ruff>=0.3",
+]
+
+[project.urls]
+Repository = "https://github.com/kiarash-mansourpour/geochem-agent"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

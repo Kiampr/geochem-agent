@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data caches (keep small examples only)
+data/cache/
+data/training/
+data/*.parquet
+data/*.npz
+!data/.gitkeep
+!data/example_*.json
+
+# Model artifacts
+*.pt
+*.pth
+*.pkl
+!data/example_*.joblib
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Private working notes (not for public repo)
+outreach_email.md
+report/report_technical_deepdive.md
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
